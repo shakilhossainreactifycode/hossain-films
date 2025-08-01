@@ -1,0 +1,21 @@
+[debug] [2025-08-01T15:59:58.675Z] ----------------------------------------------------------------------
+[debug] [2025-08-01T15:59:58.677Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\user\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-08-01T15:59:58.678Z] CLI Version:   14.11.2
+[debug] [2025-08-01T15:59:58.678Z] Platform:      win32
+[debug] [2025-08-01T15:59:58.678Z] Node Version:  v22.14.0
+[debug] [2025-08-01T15:59:58.678Z] Time:          Fri Aug 01 2025 21:59:58 GMT+0600 (Bangladesh Standard Time)
+[debug] [2025-08-01T15:59:58.678Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-01T15:59:58.682Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-01T15:59:58.683Z] > authorizing via signed-in user (reactifycode@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\WeddingVenue-main\WeddingVenue-main
+
